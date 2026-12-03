@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="Viewport" content="width=device-width, initial-scale=1.0">
+        <title>Anmeldeformular</title>
+        <link rel="stylesheet" href="styles/stylesForm.css">
+        <script src="mehods.js" defer></script>
+        <!--<script src="checkForm.js" defer></script> -->
+        <script src="formJSON.js" defer></script>
+
+    </head>
+
+    <body>
+        <h1>Registrierung Bass_Fanclub</h1>
+        <form action="Formular.html" method="get" id="Formular">
+            <!--Aufnahme der persönlichen Daten-->
+            
+            <fieldset>
+                
+                <legend>Persönliche Daten</legend>
+                <div class="pd">
+
+                <div style="grid-area: Name;"> 
+                <label for="name" >Name*</label>
+                <input type="text"
+                       id="name"
+                       placeholder="MaxMustermann"
+                       title="Muss keine Klarname sein"
+                       aria-label="muss kein Klarname sein"
+                       pattern="^[A-Za-z,/s]+"
+                       name="name" required> <br>
+                </div>    
+
+                <div style="grid-area: Alter;">
+                <label for="age">Alter*</label>
+                <input type="number"
+                       id="age"
+                       min="18"
+                       max="99"
+                       placeholder="18"
+                       title="min. 18"
+                       aria-label="Mindestalter 18"
+                       name="age" required> <br>
+                </div>
+
+                
+                <div style="grid-area: strtname;">
+                <label for="strt">Straßenname</label>
+                <input id="strt" 
+                       type="text"
+                       aria-label="letters-only"
+                       pattern="[A-Z,a-z,Ü,ü,Ö,ö,Ä,ä,ß,/s]+"
+                       name="Adresse" required>
+                </div>
+
+                <div style="grid-area: Hausnummer;">
+                <label for="Hausnummer">Hausnummer</label>
+                <input id="Hausnummer"
+                       type="text"
+                       pattern="[0-9-az]{4}"
+                       name="Adresse" required>
+                </div>
+
+                <div style="grid-area: PLZ;">
+                <label for="PLZ">Postleitzahl</label>
+                <input id="PLZ"
+                       type="text"
+                       pattern="[0-9]{5}"
+                       aria-label="BItte eine richtige Postleitzahl angeben!"
+                       name="PLZ" required> <br>
+                </div>
+                                         
+        
+                <div style="grid-area: Email;">
+                <label for="mail">Email*</label>
+                <input id="mail"
+                       type="email"
+                       placeholder="MasMustermann@gmail.com"
+                       pattern="[A-Za-z,0-9._+\-]+@[A-Za-z,0-9.]+\.[a-z]{3}"
+                       name="mail" required> <br>
+                </div>
+
+                       
+                <div style="grid-area: Telefonnummer;">
+                <label for="tel">Telefonnummer (komplett)</label>
+                <input id="tel"
+                       type="tel"
+                       pattern="[0-9/s]{14}"
+                       placeholder="+49 0000 00000000"
+                       name="tel"> <br>
+                </div>
+       
+              <div style="grid-area: PWT;">
+              <label for="pwd">Passwort*</label>
+              <input id="pwd"
+                     type="password"
+                     pattern="[A-Za-z,0-9]{8,}"
+                     title="min. 8 Zeichen und keine Sonderzeichen"
+                     aria-label="min. 8 Zeichen und keine Sonderzeichen"
+                     name="pwd" required>
+              </div>
+                </div>
+               </fieldset>
+              
+
+              
+               
+            
+
+            
+
+            <!--Erfassung des Erfahrungsgrad-->
+            <fieldset>
+
+                <legend>Wie gut kennst du dich mit dem Bass aus?</legend>
+
+               <div class="radio">
+
+                
+                <label for="kein">ich spiele kein Bass</label>
+                <input id="kein"
+                       type="radio"
+                       name="experience"> <br> <!--name muss bei allen Optionen gleich sein, damit System erkennt, dass sie zusammen gehören!!!!-->
+                
+
+                
+                <label for="Anfänger">Ich bin Anfänger</label>
+                <input id="Anfänger"
+                       type="radio"
+                       name="experience"> <br>
+                       
+                <label for="Intermediate">Ich habe schon etwas Erfahrung</label>
+                <input id="Intermediate"
+                       type="radio"
+                       name="experience"> <br>
+                       
+                <label for="profi">Ich spiele schon lange Bass</label>
+                <input id="profi"
+                       type="radio"
+                       name="experience"> <br>
+                </div>
+            </fieldset>
+            
+
+            <fieldset>
+
+              <div class="spam">
+              <label for="selectSpam">Wieviel News, Infos und co wollen sie von uns erhalten?</label>
+              <select id="selectSpam">
+                    <option value="all">Ich möchte E-mails und Post erhalten</option>
+                    <option value="half">Ich möchte höchstens E-mails erhalten</option>
+                    <option value="nothing">Ich möchte in Ruhe gelassen werden</option> 
+              </select>
+              </div>
+            </fieldset>
+            
+            <fieldset>
+              <div class="submitReset">
+                <input type="submit" id="sub" class="button">
+                <input type="reset" id="res" class="button">
+              </div>
+            </fieldset>
+
+            <a href="index.html">Hier gehts zurück zur Website</a>
+        </form>
+    </body>
+</html>
